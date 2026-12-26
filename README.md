@@ -1,16 +1,26 @@
-## Hi there 👋
+# Dr. M. Rishi Kiran
 
-<!--
-**RishiKiran96/Rishikiran96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Physician · Developer · Open-source enthusiast**
 
-Here are some ideas to get you started:
+Internal medicine physician developing open-source tools at the intersection of medicine, accessibility, education, privacy and embedded technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of interest
+
+- Digital health and medical informatics
+- Assistive technology
+- Medical education and simulation
+- Privacy-first applications
+- Embedded systems and edge AI
+
+## Projects
+
+| Project | Focus |
+|---|---|
+| [Bharath Reports](https://github.com/Riskyrun69/bharath-reports) | Medical laboratory report management |
+| [Bonnielyser](https://github.com/Riskyrun69/bonnielyser) | Pet behaviour accessibility |
+| [Daddict](https://github.com/Riskyrun69/daddict) | Behavioural self-monitoring |
+| [Cardiac Cycle Simulator](https://github.com/Riskyrun69/cardiac-cycle-simulator) | Medical education |
+| [Glyph Studio](https://github.com/Riskyrun69/bhattu-glyph-studio) | Glyph interface development |
+| [VEX-1](https://github.com/Riskyrun69/vex-1) | Embedded robotics |
+
+My goal is to make useful technology more accessible, affordable and transparent through open-source development.
